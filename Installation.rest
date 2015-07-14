@@ -13,6 +13,8 @@ Packages for the ``x86_64`` architecture are currently available for the followi
 
 - Debian 7 (Wheezy)
 - Debain 8 (Jessie)
-- Ubuntu LTS 14.04
+- Ubuntu LTS 14.04 (coming soon)
+
+The repository is currently hosted by `DESY <www.desy.de>`
 
 
