@@ -29,6 +29,25 @@ or on an Ubuntu system prefix the expression with a ``sudo``
 
     $sudo wget -q -O - http://repos.pni-hdri.de/debian_repo.pub.gpg | apt-key add -
 
-In the next step the file with the 
+In the next the files with the repository links must be downloaded. For this purpose change to the 
+``/etc/apt/sources.d`` directory
+
+::
+    
+    $cd /etc/apt/sources.d
+
+On Debian (as ``root``) Wheezy download 
+
+::
+
+    $wget http://repos.pni-hdri.de/wheezy-pni-hdri.list
+
+and on Jessie 
+
+:: 
+
+    $wget http://repos.pni-hdri.de/wheezy-pni-hdri.list
+
+
 
 
