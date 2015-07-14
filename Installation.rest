@@ -7,8 +7,8 @@ Install from sources
 Install via the package manager
 ===============================
 
-Install on Debian and its derivatives
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  Install on Debian and its derivatives
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Packages for the ``x86_64`` architecture are currently available for the following Debian based distributions
 
