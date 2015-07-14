@@ -6,6 +6,7 @@ Install from sources
 
 Install via the package manager
 ===============================
+
 Install on Debian and derived systems
 -------------------------------------
 
