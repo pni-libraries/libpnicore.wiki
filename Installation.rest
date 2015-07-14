@@ -6,6 +6,13 @@ Install from sources
 
 Install via the package manager
 ===============================
+Manual installations, as described in the previous section, are hardly ever a good choice unless you 
+really know what you are doing. Modern Linux distributions use a package manager to install 
+and remove software on the system (in particular removing the software can be rather painful after
+a manual installation). The most commonly used package formats currently in use are RPM (for RedHat 
+based distributions and DEB for Debian based systems). We currently provide only packages for 
+Debian based systems. 
+
 Install on Debian and its derivatives
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
