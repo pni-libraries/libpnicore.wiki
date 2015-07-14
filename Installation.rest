@@ -15,6 +15,6 @@ Packages for the ``x86_64`` architecture are currently available for the followi
 - Debain 8 (Jessie)
 - Ubuntu LTS 14.04 (coming soon)
 
-The repository is currently hosted by `DESY <www.desy.de>`__
+The repository is currently hosted by `DESY <http://www.desy.de>`__
 
 
