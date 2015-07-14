@@ -16,11 +16,17 @@ Packages for the ``x86_64`` architecture are currently available for the followi
 - Ubuntu LTS 14.04 (coming soon)
 
 The repository is currently hosted by `DESY <http://www.desy.de>`__. The same GPG key is used for all distributions and repositories. So the first step is to download the key and make register it with the 
-package management system 
+package management system. On Debian systems login as root user and type  
 
 ::
 
-    wget -q -O - http://repos.pni-hdri.de/debian_repo.pub.gpg | apt-key add -
+    $wget -q -O - http://repos.pni-hdri.de/debian_repo.pub.gpg | apt-key add -
+
+or on an Ubuntu system prefix the expression with a ``sudo``
+
+::
+
+    $sudo wget -q -O - http://repos.pni-hdri.de/debian_repo.pub.gpg | apt-key add -
 
 In the next step the file with the 
 
