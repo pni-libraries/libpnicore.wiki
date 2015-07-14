@@ -19,6 +19,7 @@ The repository is currently hosted by `DESY <http://www.desy.de>`__. The same GP
 package management system 
 
 ::
+
     wget -q -O - http://repos.pni-hdri.de/debian_repo.pub.gpg | apt-key add -
 
 In the next step the file with the 
