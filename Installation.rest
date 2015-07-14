@@ -46,7 +46,7 @@ and on Jessie
 
 :: 
 
-    $wget http://repos.pni-hdri.de/wheezy-pni-hdri.list
+    $wget http://repos.pni-hdri.de/jessie-pni-hdri.list
 
 
 
