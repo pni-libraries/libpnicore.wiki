@@ -40,7 +40,7 @@ In the next the files with the repository links must be downloaded. For this pur
 
 ::
     
-    $cd /etc/apt/sources.d
+    $cd /etc/apt/sources.list.d
 
 On Debian (as ``root``) Wheezy download 
 
