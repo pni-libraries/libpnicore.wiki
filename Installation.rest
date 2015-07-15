@@ -36,7 +36,7 @@ or on an Ubuntu system prefix the expression with a ``sudo``
     $sudo wget -q -O - http://repos.pni-hdri.de/debian_repo.pub.gpg | apt-key add -
 
 In the next the files with the repository links must be downloaded. For this purpose change to the 
-``/etc/apt/sources.d`` directory
+``/etc/apt/sources.list.d`` directory
 
 ::
     
